@@ -19,7 +19,7 @@ services:
       DB_PORT: "${DB_PORT:-5432}"
       DB_DATABASE: "${DB_DATABASE:-db_LandingPage}"
       DB_USERNAME: "${DB_USERNAME:-postgres}"
-      DB_PASSWORD: "${DB_PASSWORD:-Abitabit9898}"
+      DB_PASSWORD: "${DB_PASSWORD:?DB_PASSWORD is required}"
       SESSION_DRIVER: "${SESSION_DRIVER:-redis}"
       SESSION_LIFETIME: 120
       CACHE_STORE: "${CACHE_STORE:-redis}"
@@ -63,7 +63,7 @@ services:
       DB_PORT: "${DB_PORT:-5432}"
       DB_DATABASE: "${DB_DATABASE:-db_LandingPage}"
       DB_USERNAME: "${DB_USERNAME:-postgres}"
-      DB_PASSWORD: "${DB_PASSWORD:-Abitabit9898}"
+      DB_PASSWORD: "${DB_PASSWORD:?DB_PASSWORD is required}"
       REDIS_HOST: redis
       REDIS_PORT: 6379
       QUEUE_CONNECTION: "${QUEUE_CONNECTION:-redis}"
@@ -97,7 +97,7 @@ services:
       DB_PORT: "${DB_PORT:-5432}"
       DB_DATABASE: "${DB_DATABASE:-db_LandingPage}"
       DB_USERNAME: "${DB_USERNAME:-postgres}"
-      DB_PASSWORD: "${DB_PASSWORD:-Abitabit9898}"
+      DB_PASSWORD: "${DB_PASSWORD:?DB_PASSWORD is required}"
       REDIS_HOST: redis
       REDIS_PORT: 6379
       CACHE_STORE: "${CACHE_STORE:-redis}"
@@ -120,7 +120,7 @@ services:
     environment:
       POSTGRES_DB: "${DB_DATABASE:-db_LandingPage}"
       POSTGRES_USER: "${DB_USERNAME:-postgres}"
-      POSTGRES_PASSWORD: "${DB_PASSWORD:-Abitabit9898}"
+      POSTGRES_PASSWORD: "${DB_PASSWORD:?DB_PASSWORD is required}"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     networks:
